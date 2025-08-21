@@ -1,0 +1,5 @@
+streamlit
+opencv-python
+numpy
+matplotlib
+Pillow # Often implicitly used by Streamlit or cv2's image reading
